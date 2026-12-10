@@ -58,6 +58,13 @@ header a:hover {
   color: rgb(77, 77, 77);
   background-color: rgb(255, 251, 0);
 }
+#highlights h2 {
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 40px;
+  margin: 24px 0;
+  color: rgb(59, 65, 64);
+}
 .destination img {
   object-fit: cover;
   height: 200px;
@@ -68,9 +75,23 @@ header a:hover {
 .destination {
   margin: 0 20px;
 }
+#highlights {
+  padding: 24px;
+  background: linear-gradient(45deg, rgb(227, 255, 253), rgb(202, 243, 240));
+}
 #destinations {
   display: flex;
   width: 90%;
   margin: auto;
   margin-bottom: 40px;
+  justify-content: center;
+}
+.destination p {
+  text-align: center;
+  font-size: 24px;
+  color: rgb(124, 123, 123);
+  margin: 20px 0;
+}
+.destination strong {
+  color: rgb(0, 160, 117);
 }
